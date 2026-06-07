@@ -1,0 +1,5 @@
+numpy>=2.1.0
+python-dotenv>=1.0.1
+soundcard>=0.4.3
+websockets>=14.1
+pytest>=9.0.0
